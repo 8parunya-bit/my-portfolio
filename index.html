@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | ภรัณยา บุญมี</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #4f46e5;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>แฟ้มสะสมผลงานด้านเทคโนโลยีสารสนเทศ</h1>
+    <p>น.ส.ภรัณยา บุญมี | Gifted Computer</p>
+    <img src="data:image/jpeg;base64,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" alt="profile">
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>ประวัติส่วนตัวและการศึกษา</h2>
+    <div class="card">
+      <p><strong>ชื่อ:</strong> น.ส.ภรัณยา บุญมี</p>
+      <p><strong>วันเกิด:</strong> 5 สิงหาคม 2552 (อายุ 16 ปี)</p>
+      <p><strong>โรงเรียน:</strong> โรงเรียนบุญวาทย์วิทยาลัย</p>
+      <p><strong>ระดับชั้น:</strong> มัธยมศึกษาปีที่ 4</p>
+      <p><strong>แผนการเรียน:</strong> Gifted Computer</p>
+      <p><strong>เกรดเฉลี่ย (วิทย์-คณิต-คอม):</strong> 3.37</p>
+    </div>
+  </section>
+
+  <!-- Interest -->
+  <section>
+    <h2>ความสนใจด้านเทคโนโลยีสารสนเทศ (IT)</h2>
+    <div class="card">
+      <p>
+        ข้าพเจ้ามีความสนใจในการศึกษาและทำงานด้านเทคโนโลยีสารสนเทศ 
+        เนื่องจากเล็งเห็นถึงบทบาทสำคัญของเทคโนโลยีในการพัฒนาระบบและแก้ไขปัญหาในชีวิตประจำวัน
+        จากการเรียนรู้และฝึกฝนทักษะด้านคอมพิวเตอร์และการเขียนโปรแกรม
+        ทำให้เกิดความมุ่งมั่นที่จะศึกษาต่อในสาขาที่เกี่ยวข้องกับ IT
+        เพื่อพัฒนาเป็นอาชีพและสร้างประโยชน์ให้แก่สังคม
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>ทักษะและความรู้ด้านไอที</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>ภาษา / เทคโนโลยี</h3>
+        <ul>
+          <li>Python (พื้นฐาน)</li>
+          <li>HTML / CSS</li>
+          <li>C (เบื้องต้น)</li>
+          <li>Scratch</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>เครื่องมือ</h3>
+        <ul>
+          <li>Visual Studio Code</li>
+          <li>Canva</li>
+          <li>Microsoft Excel</li>
+          <li>Google Workspace</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>ความสามารถ</h3>
+        <ul>
+          <li>การคิดเชิงตรรกะ</li>
+          <li>การแก้ปัญหาอย่างเป็นระบบ</li>
+          <li>การทำงานเป็นทีม</li>
+          <li>ออกแบบเว็บไซต์พื้นฐาน</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>ผลงานและโครงงาน</h2>
+    <div class="card">
+      <p>
+        เคยจัดทำโครงงานในรายวิชาคอมพิวเตอร์และกิจกรรมในชั้นเรียน
+        โดยเริ่มจากการวางแผน ออกแบบแนวคิด ลงมือปฏิบัติ และนำเสนอผลงาน
+        ซึ่งช่วยพัฒนาทักษะการคิดวิเคราะห์ การแก้ปัญหา และการทำงานร่วมกับผู้อื่น
+      </p>
+    </div>
+  </section>
+
+  <!-- University -->
+  <section>
+    <h2>เหตุผลที่เลือกมหาวิทยาลัยเชียงใหม่</h2>
+    <div class="card">
+      <p>
+        มหาวิทยาลัยเชียงใหม่เป็นสถาบันที่มีความโดดเด่นด้านเทคโนโลยีและการเรียนการสอน
+        หลักสูตรมีความสอดคล้องกับเป้าหมายด้านเทคโนโลยีสารสนเทศของข้าพเจ้า
+        ข้าพเจ้ามีความตั้งใจที่จะพัฒนาตนเองทั้งด้านวิชาการและทักษะวิชาชีพ
+        เพื่อเติบโตเป็นบุคลากรที่มีคุณภาพในอนาคต
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Portfolio | ภรัณยา บุญมี
+  </footer>
+
+</body>
+</html>
